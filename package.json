@@ -1,0 +1,13 @@
+{
+  "name": "school-chat",
+  "version": "1.0.0",
+  "private": true,
+  "description": "校园聊 · 基于中转服务器的班级群聊网站",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
